@@ -1,0 +1,56 @@
+# NAME: Gemini
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+payload:
+  - DOMAIN,alkalimakersuite-pa.clients6.google.com
+# UPDATED 2025.11.25
+# Source https://github.com/SukkaW/Surge/blob/master/Source/non_ip/ai.conf
+# Others Source https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Gemini/Gemini.list
+# >> Google Gemini
+  - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,gemini.google
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN,aisandbox-pa.googleapis.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
+# >> Google DeepMind
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+# >> Google Generative Language API
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,geller-pa.googleapis.com
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-REGEX,^.*-pa\.googleapis\.com$
+# >> Google AI Studio
+  - DOMAIN,ai.google.dev
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN-SUFFIX,clients6.google.com
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-REGEX,^.*-pa\.clients6\.google\.com$
+  - DOMAIN-SUFFIX,flow.google
+# >> Google NotebookLM
+  - DOMAIN-SUFFIX,notebooklm.google
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - DOMAIN-SUFFIX,notebook.google.com
+# >> Google Jules
+  - DOMAIN,jules.google.com
+# Antigravity
+  - DOMAIN,antigravity.google
+  - DOMAIN,antigravity-unleash.goog
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+# Gemini Code Assist
+  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
+# Stitch
+  - DOMAIN,stitch.withgoogle.com
+# Others
+  - DOMAIN-SUFFIX,apis.google.com
+  - DOMAIN-KEYWORD,colab
+  - DOMAIN-KEYWORD,developerprofiles
+  - DOMAIN-KEYWORD,generativelanguage
+  - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,c.gle
+  - DOMAIN,aida.googleapis.com
+  - DOMAIN,aicode.googleapis.com
